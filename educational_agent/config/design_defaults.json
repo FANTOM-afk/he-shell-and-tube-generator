@@ -1,0 +1,16 @@
+{
+  "cp_water_J_kgK": 4180,
+  "density_water_kg_m3": 1000,
+  "minimum_F": 0.85,
+  "energy_balance_relative_tolerance": 0.02,
+  "tube_outer_diameter_m": 0.01905,
+  "tube_wall_thickness_m": 0.001651,
+  "tube_total_length_m": 6.0,
+  "tube_projection_each_end_m": 0.025,
+  "tubesheet_thickness_each_m": 0.025,
+  "pitch_ratio": 1.25,
+  "partition_lane_m": 0.020,
+  "bundle_shell_diametral_clearance_m": 0.020,
+  "baffle_spacing_m": 0.25,
+  "baffle_cut_fraction": 0.25
+}

@@ -1,0 +1,11 @@
+{
+  "ui.py": "90f027032323012acdb0632d09c2ad8eef3985eba6f65fab382a1c1e79570010",
+  "assets/workspace.css": "925087ba3a87de983abf4aecd323f0c5698a9cc4686f5eebdbc2b7ce9e526d56",
+  "assets/calendula.jpg": "36d27ba5c4f16951e5bf457c509c1f804e8d20e247ae417597872a70f0b9e5cc",
+  "he_agent/chat_rendering.py": "aedbd6725bbe75937051cdcc74c2757dfa96ab9357975008d1cfb7e8ecbac7b4",
+  "he_agent/chat_navigation.py": "5fc56b34b5ce0554e9a5001fe8db6c18131b9c2ab2ede9d4dcf100a09b980884",
+  "image_gen.py": "c91cb1b9008b90f9eb6aeeec3fcfe7345dc9c8d737468056cf4e771d97c55c6e",
+  "he_agent/image_workflow.py": "474d70b949fe6bdfbe18063044d957906dc83bf5e67dcd2a471d115f8e1c78e3",
+  ".streamlit/config.toml": "31635030e9925d3be769aaecf25b18407187472b9dcefd970292476723f333e3",
+  "he_agent/preliminary_design.py::save_schematic": "c5c16596217c40638a6176b5ab32a5a9dce997454f1afbcebb5d8cb837626fa0"
+}

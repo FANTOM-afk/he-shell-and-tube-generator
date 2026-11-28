@@ -1,0 +1,11 @@
+{
+  "hot_mass_flow_kg_s": 80,
+  "hot_inlet_C": 60,
+  "hot_outlet_C": 40,
+  "cold_mass_flow_kg_s": 160,
+  "cold_inlet_C": 20,
+  "cold_outlet_C": 30,
+  "U_dirty_W_m2K": 1000,
+  "shell_passes": 1,
+  "tube_passes": 2
+}

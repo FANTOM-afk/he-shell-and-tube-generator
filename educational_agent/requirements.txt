@@ -1,0 +1,8 @@
+# Direct dependencies, pinned to the versions used for this project.
+openai==1.93.0
+httpx[socks]==0.28.1
+python-dotenv==1.2.1
+streamlit==1.49.0
+Pillow==11.2.1
+
+tzdata==2025.2
