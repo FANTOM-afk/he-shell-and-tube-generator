@@ -1,3 +1,5 @@
+[فارسی](CUSTOMIZATION_FA.md) | [English](CUSTOMIZATION_EN.md)
+
 # Customization guide
 
 Start with the [architecture map](ARCHITECTURE.md). Change one boundary at a time and run the offline checks after modifying Python code.

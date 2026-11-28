@@ -1,3 +1,5 @@
+[فارسی](INSTALLATION_FA.md) | [English](INSTALLATION_EN.md)
+
 # Installation
 
 ## Requirements

@@ -1,3 +1,5 @@
+[فارسی](ARCHITECTURE_FA.md) | [English](ARCHITECTURE_EN.md)
+
 # Architecture
 
 The language model handles conversation and, in live mode, limited routing and extraction. Python owns every numerical result. This repository is a teaching edition of a larger agent: backend code is shortened, while the existing interface and graphic implementations are preserved in full.

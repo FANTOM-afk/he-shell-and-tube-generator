@@ -1,3 +1,5 @@
+[فارسی](README_FA.md) | [English](README_EN.md)
+
 # HE Shell & Tube Generator
 
 **An educational AI agent for preliminary shell-and-tube heat exchanger sizing.**
@@ -70,3 +72,12 @@ python -m unittest discover -s tests -v
 After editing runtime files, run `python refresh_manifest.py`. Add a new runtime file explicitly with `--add he_agent/new_tool.py`. Git checkout line-ending differences are accounted for in text-file hashes. Local secrets, conversations, outputs and virtual environments are excluded.
 
 Offline behavior and full-interface rendering have been checked in the project environment. Live provider calls, actual generated images and a fresh internet dependency install were not part of those offline checks. Hosted CI results are available after publication.
+
+## License
+
+This project is licensed under the [MIT License](LICENSE).
+Copyright (c) 2026 FANTOM-afk.
+
+---
+
+Made with ❤️ by FANTOM-afk

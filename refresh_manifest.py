@@ -25,11 +25,13 @@ def main():
         if source.is_symlink() or project.resolve() not in source.resolve().parents:
             raise ValueError('File must remain inside educational_agent: ' + name)
         files[name] = payload_sha256(source)
-    guide = project/'ROADMAP_FA.md'
-    installed_guide = (base/'docs/ROADMAP_FA.md').read_text(encoding='utf-8')
-    installed_guide = installed_guide.replace('](../educational_agent/', '](')
-    guide.write_text(installed_guide, encoding='utf-8')
-    files['ROADMAP_FA.md'] = payload_sha256(guide)
+    for language in ('FA', 'EN'):
+        guide_name = f'ROADMAP_{language}.md'
+        guide = project/guide_name
+        installed_guide = (base/'docs'/guide_name).read_text(encoding='utf-8')
+        installed_guide = installed_guide.replace('](../educational_agent/', '](')
+        guide.write_text(installed_guide, encoding='utf-8')
+        files[guide_name] = payload_sha256(guide)
     manifest['files'] = files
     path.write_text(json.dumps(manifest, ensure_ascii=False, indent=2) + '\n', encoding='utf-8')
     print('Updated public payload manifest:', len(files), 'files.')
